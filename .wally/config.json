@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "REPO_URL=git@github.com:TencentCloud/octop-memory.git ./scripts/deploy-openclaw.sh",
+    "guide": "",
+    "verify": "$HOME/.venv/octopmemory/bin/octop-memory openclaw doctor --openclaw-config \"$HOME/.openclaw/openclaw.json\" --extensions-dir \"$HOME/.openclaw/extensions\"",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No rollback command is defined: scripts/deploy-openclaw.sh only supports an idempotent rerun for upgrades, not reverting to a previous deployed baseline.",
+      "No effective-version / acceptance verification gate: the step-7 doctor self-check is non-blocking (|| warn) and cannot confirm the deployed version or fail the deployment.",
+      "No documented credential provisioning or target-environment baseline for the deploy target (REPO_URL git access, OpenClaw host paths, namespace, DB_PATH)."
+    ]
+  },
+  "it": {
+    "command": "make all",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No explicit success_criteria in the candidate files: the CI quality job only relies on step exit codes for make lint / make typecheck / make test, with no coverage threshold or aggregate gate definition.",
+      "PostgreSQL parity is unproven by the default gate: pytest cases skip silently without TEST_POSTGRES_DSN (README: skipped PG cases do not prove compatibility)."
+    ]
+  }
+}
