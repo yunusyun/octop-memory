@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "./scripts/deploy-openclaw.sh",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No deployment target environment or baseline is defined: scripts/deploy-openclaw.sh installs the plugin only on a local host under $HOME/.openclaw, with no staging/production host, deploy scope, or effective-version verification.",
+      "No credential acquisition method is documented: REPO_URL requires SSH access and Makefile publish requires PYPI_TOKEN, but the source or secret store for these credentials is not specified.",
+      "No rollback command exists: the deploy script is idempotent and rerunnable but does not restore a previous version; there is also no standalone verify command (only a doctor self-check embedded inside the script).",
+      "The deploy entry is ambiguous: scripts/deploy-openclaw.sh (plugin install), make publish (PyPI release), and octop-memory serve (standalone server, guide in SERVER.md which was not among the reviewed files) are all candidates; no single canonical deploy command is defined."
+    ]
+  },
+  "it": {
+    "command": "bash scripts/e2e_openclaw_test.sh",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No reproducible IT environment is defined: scripts/e2e_openclaw_test.sh requires an OpenClaw-installed host, a prior AI conversation to populate raw_events, and optional dashboard dependencies; no test-data or environment setup is configured.",
+      "No reliable aggregate acceptance criteria: the verifier exits 0 when FAILED=0, but most checks emit warn/skip rather than fail, so exit 0 can coexist with skipped bridge, database, and dashboard validation.",
+      "No credential or target-host acquisition method for the integration run is documented in the reviewed files."
+    ]
+  }
+}
