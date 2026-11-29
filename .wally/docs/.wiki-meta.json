@@ -1,0 +1,1710 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T18:30:47Z",
+  "commitHash": "beeef99a05c4d317dbb890d73bafeef57343f417",
+  "branch": "chore/wally-init-20261129-c90221",
+  "mode": "full",
+  "pageCount": 38,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/api-and-mcp-service.md",
+    "architecture/async-job-worker.md",
+    "architecture/core-engine.md",
+    "architecture/data-and-adapter.md",
+    "architecture/ui-and-cli.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/openai-compat-llm.md",
+    "integrations/downstream/embedding-providers.md",
+    "integrations/downstream/vector-index-backends.md",
+    "business/index.md",
+    "business/wf-capture-extract-promote.md",
+    "business/wf-recall.md",
+    "business/wf-manual-document-governance.md",
+    "business/wf-migration-portable.md",
+    "business/wf-space-token-admin.md",
+    "business/domain-models/index.md",
+    "business/domain-models/memory-layer-entities.md",
+    "contracts/api-reference.md",
+    "contracts/api/mcp-tools.md",
+    "contracts/api/admin-http.md",
+    "contracts/api/bridge-jsonrpc.md",
+    "contracts/api/cli-commands.md",
+    "contracts/api/dashboard-http.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    ".githooks/pre-commit": [
+      "operations/dev-and-test.md"
+    ],
+    ".github/workflows/ci.yml": [
+      "contracts/configuration.md",
+      "operations/dev-and-test.md"
+    ],
+    ".github/workflows/release.yml": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "AGENTS.md": [
+      "operations/dev-and-test.md"
+    ],
+    "CONTRIBUTING.md": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "Makefile": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "README.md": [
+      "integrations/downstream/embedding-providers.md",
+      "integrations/downstream/vector-index-backends.md",
+      "operations/boundary.md",
+      "overview/business-architecture.md"
+    ],
+    "SERVER.md": [
+      "architecture/api-and-mcp-service.md",
+      "business/wf-space-token-admin.md",
+      "contracts/api-reference.md",
+      "contracts/api/admin-http.md",
+      "contracts/api/mcp-tools.md",
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "docs/agent/DECISIONS.md": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "docs/agent/GLOSSARY.md": [
+      "overview/glossary.md"
+    ],
+    "docs/agent/KNOWN_RISKS.md": [
+      "contracts/api/dashboard-http.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "docs/agent/PROJECT_MAP.md": [
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "contracts/configuration.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/system-architecture.md"
+    ],
+    "plugins/harness/install.sh": [
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "plugins/harness/octopmemory_harness/cli.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/claude-code/stop-capture.mjs": [
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/codex/user-prompt-recall.mjs": [
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/dsh/memory-target.mjs": [
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/dsh/stop-capture.mjs": [
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/kiro/stop-capture.mjs": [
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/lib/octop-memory-client.mjs": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/hook_scripts/lib/octop_ingest.py": [
+      "contracts/configuration.md"
+    ],
+    "plugins/harness/octopmemory_harness/installer.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/configuration.md",
+      "operations/boundary.md"
+    ],
+    "plugins/hermes/octopmemory/cli.py": [
+      "architecture/ui-and-cli.md"
+    ],
+    "plugins/hermes/octopmemory/install_lib.py": [
+      "contracts/configuration.md"
+    ],
+    "plugins/openclaw/octopmemory/src/config.ts": [
+      "contracts/configuration.md"
+    ],
+    "plugins/openclaw/octopmemory/src/index.ts": [
+      "architecture/ui-and-cli.md"
+    ],
+    "pyproject.toml": [
+      "architecture/index.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "contracts/api/cli-commands.md",
+      "contracts/api/dashboard-http.md",
+      "contracts/configuration.md",
+      "integrations/downstream/embedding-providers.md",
+      "integrations/downstream/vector-index-backends.md",
+      "integrations/index.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "overview/system-architecture.md"
+    ],
+    "scripts/deploy-openclaw.sh": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_memory/__init__.py": [
+      "architecture/module-dep-matrix.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/_config_io.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/embedding-providers.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/adapters/bridge/__init__.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "operations/boundary.md"
+    ],
+    "src/octop_memory/adapters/bridge/handlers.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/wf-manual-document-governance.md",
+      "contracts/api-reference.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/adapters/bridge/server.py": [
+      "architecture/api-and-mcp-service.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "contracts/configuration.md",
+      "integrations/downstream/openai-compat-llm.md",
+      "integrations/topology-and-mapping.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/adapters/cli/__init__.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md",
+      "overview/business-architecture.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/adapters/cli/atom_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/candidate_cmd.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/config.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/consolidate_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/dashboard.py": [
+      "architecture/async-job-worker.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md",
+      "contracts/api/dashboard-http.md",
+      "contracts/configuration.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/adapters/cli/db_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/entity_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/episode_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/gc_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/journal_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/memory_cmd.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/migration_cmd.py": [
+      "business/wf-migration-portable.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/openclaw_cmd.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_memory/adapters/cli/page_cmd.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/adapters/cli/portable_cmd.py": [
+      "business/wf-migration-portable.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/raw_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/recall_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/server_cmd.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/ui-and-cli.md",
+      "business/wf-space-token-admin.md",
+      "contracts/api/cli-commands.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_memory/adapters/cli/thread_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/dashboard/server.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/index.md",
+      "contracts/api-reference.md",
+      "contracts/api/dashboard-http.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/adapters/dashboard/static/index.html": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/dashboard-http.md"
+    ],
+    "src/octop_memory/application/checkpoint_maintenance.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/application/config.py": [
+      "business/wf-capture-extract-promote.md",
+      "business/wf-recall.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_memory/application/dashboard_data.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "contracts/api-reference.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/application/host_files.py": [
+      "architecture/async-job-worker.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/application/path_projection.py": [
+      "contracts/api/bridge-jsonrpc.md",
+      "operations/boundary.md"
+    ],
+    "src/octop_memory/application/runtime.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-manual-document-governance.md",
+      "business/wf-recall.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "contracts/api/mcp-tools.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/openai-compat-llm.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/core.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/domain-models/memory-layer-entities.md",
+      "business/index.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-recall.md",
+      "contracts/configuration.md",
+      "integrations/downstream/embedding-providers.md",
+      "integrations/downstream/vector-index-backends.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/domain/alias.py": [
+      "business/domain-models/memory-layer-entities.md"
+    ],
+    "src/octop_memory/domain/codex_review.py": [
+      "contracts/api/mcp-tools.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_memory/domain/retention.py": [
+      "architecture/index.md",
+      "business/wf-manual-document-governance.md"
+    ],
+    "src/octop_memory/operations/migration/__init__.py": [
+      "architecture/index.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/backfill.py": [
+      "architecture/async-job-worker.md",
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/export.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/import_.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/adopter.py": [
+      "business/wf-migration-portable.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_memory/operations/migration/portable/doctor.py": [
+      "business/wf-migration-portable.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_memory/operations/migration/portable/models.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/packer.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/sources.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/preview.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/rename.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/retention.py": [
+      "architecture/index.md",
+      "business/index.md",
+      "business/wf-manual-document-governance.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/episode/__init__.py": [
+      "business/wf-capture-extract-promote.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/openai-compat-llm.md"
+    ],
+    "src/octop_memory/pipeline/episode/digest.py": [
+      "architecture/async-job-worker.md",
+      "architecture/index.md",
+      "integrations/downstream/openai-compat-llm.md"
+    ],
+    "src/octop_memory/pipeline/extractor/__init__.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-capture-extract-promote.md",
+      "integrations/downstream/openai-compat-llm.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/extractor/parser.py": [
+      "contracts/error-codes.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/checkpoint_gc.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/consolidate.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/dreaming.py": [
+      "architecture/async-job-worker.md",
+      "business/wf-manual-document-governance.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/gc.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/maintenance.py": [
+      "architecture/async-job-worker.md",
+      "architecture/index.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/vacuum.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/page/regenerator.py": [
+      "architecture/async-job-worker.md",
+      "architecture/index.md",
+      "business/domain-models/memory-layer-entities.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/openai-compat-llm.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/page/trigger.py": [
+      "architecture/async-job-worker.md",
+      "business/wf-capture-extract-promote.md"
+    ],
+    "src/octop_memory/pipeline/page/user_notes.py": [
+      "business/domain-models/memory-layer-entities.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/pipeline/promotion/__init__.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/wf-capture-extract-promote.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/promotion/checks.py": [
+      "architecture/core-engine.md",
+      "business/domain-models/memory-layer-entities.md",
+      "business/wf-capture-extract-promote.md"
+    ],
+    "src/octop_memory/pipeline/promotion/llm_hook.py": [
+      "integrations/downstream/openai-compat-llm.md"
+    ],
+    "src/octop_memory/pipeline/recall/__init__.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-recall.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/pipeline/recall/budget.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/cache.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/fields.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/multi_source.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md",
+      "integrations/downstream/vector-index-backends.md"
+    ],
+    "src/octop_memory/pipeline/recall/names.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/parser.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/rerank.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/router.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/suppress.py": [
+      "business/wf-manual-document-governance.md",
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/timeout.py": [
+      "architecture/core-engine.md"
+    ],
+    "src/octop_memory/ports/llm/_protocol.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/openai-compat-llm.md",
+      "integrations/index.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/ports/llm/mock.py": [
+      "architecture/data-and-adapter.md"
+    ],
+    "src/octop_memory/ports/llm/openai_compat.py": [
+      "architecture/data-and-adapter.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/openai-compat-llm.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/server/admin.py": [
+      "architecture/api-and-mcp-service.md",
+      "business/wf-space-token-admin.md",
+      "contracts/api-reference.md",
+      "contracts/api/admin-http.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/server/app.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/wf-space-token-admin.md",
+      "contracts/api-reference.md",
+      "contracts/api/admin-http.md",
+      "contracts/api/mcp-tools.md",
+      "contracts/error-codes.md",
+      "operations/deployment-and-runtime.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/server/config.py": [
+      "architecture/api-and-mcp-service.md",
+      "business/wf-space-token-admin.md",
+      "contracts/api-reference.md",
+      "contracts/api/admin-http.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_memory/server/control.py": [
+      "architecture/api-and-mcp-service.md",
+      "business/index.md",
+      "business/wf-space-token-admin.md",
+      "contracts/api/admin-http.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md"
+    ],
+    "src/octop_memory/server/mcp.py": [
+      "architecture/api-and-mcp-service.md",
+      "business/index.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-recall.md",
+      "contracts/api-reference.md",
+      "contracts/api/mcp-tools.md",
+      "contracts/error-codes.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/server/registry.py": [
+      "architecture/api-and-mcp-service.md",
+      "architecture/module-dep-matrix.md",
+      "business/wf-space-token-admin.md",
+      "integrations/index.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/service.py": [
+      "architecture/async-job-worker.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-manual-document-governance.md",
+      "business/wf-recall.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/storage/backends/__init__.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/domain-models/memory-layer-entities.md",
+      "contracts/error-codes.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/storage/backends/fts_text.py": [
+      "architecture/data-and-adapter.md"
+    ],
+    "src/octop_memory/storage/backends/namespace.py": [
+      "architecture/data-and-adapter.md",
+      "business/wf-migration-portable.md",
+      "business/wf-space-token-admin.md",
+      "operations/deployment-and-runtime.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_memory/storage/backends/postgres.py": [
+      "architecture/data-and-adapter.md"
+    ],
+    "src/octop_memory/storage/backends/postgres_legacy.py": [
+      "architecture/data-and-adapter.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/storage/backends/postgres_pool.py": [
+      "architecture/data-and-adapter.md"
+    ],
+    "src/octop_memory/storage/backends/sqlite.py": [
+      "architecture/data-and-adapter.md",
+      "business/domain-models/index.md"
+    ],
+    "src/octop_memory/storage/driver_errors.py": [
+      "architecture/data-and-adapter.md",
+      "contracts/api/bridge-jsonrpc.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/vector-index-backends.md",
+      "integrations/index.md"
+    ],
+    "src/octop_memory/storage/vector/__init__.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "integrations/downstream/embedding-providers.md",
+      "integrations/downstream/vector-index-backends.md"
+    ],
+    "src/octop_memory/storage/vector/chroma.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/vector-index-backends.md",
+      "integrations/index.md"
+    ],
+    "src/octop_memory/storage/vector/embeddings.py": [
+      "architecture/data-and-adapter.md",
+      "contracts/configuration.md",
+      "integrations/downstream/embedding-providers.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_memory/storage/vector/qdrant.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/vector-index-backends.md",
+      "integrations/index.md"
+    ],
+    "src/octop_memory/types.py": [
+      "architecture/index.md",
+      "business/domain-models/index.md",
+      "business/domain-models/memory-layer-entities.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-manual-document-governance.md",
+      "contracts/api/mcp-tools.md",
+      "overview/glossary.md"
+    ],
+    "tests/conftest.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_agent_docs.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_architecture_boundaries.py": [
+      "architecture/module-dep-matrix.md",
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_backend_parity.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_postgres.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_recall_pipeline.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_server.py": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "externalPages": [
+    {
+      "path": "apis/index.md",
+      "reason": "SOP 接口索引，外部权威页"
+    },
+    {
+      "path": "apis/_template.md",
+      "reason": "SOP 逐接口模板，外部权威页"
+    },
+    {
+      "path": "devops/env.md",
+      "reason": "SOP 环境记录，外部权威页"
+    },
+    {
+      "path": "devops/test-env-deploy.md",
+      "reason": "SOP 测试部署记录，外部权威页"
+    },
+    {
+      "path": "integration_test/integration_test.md",
+      "reason": "SOP 集成测试记录，外部权威页"
+    },
+    {
+      "path": "sqls/README.md",
+      "reason": "SOP SQL 变更记录，外部权威页"
+    },
+    {
+      "path": "unittest/unittest.md",
+      "reason": "SOP 单测记录，外部权威页"
+    }
+  ],
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "src/octop_memory/__init__.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/service.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/storage/backends/__init__.py",
+        "src/octop_memory/ports/llm/_protocol.py",
+        "docs/agent/PROJECT_MAP.md",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "architecture/index.md",
+        "integrations/index.md",
+        "overview/callchain-panorama.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "README.md",
+        "docs/agent/PROJECT_MAP.md",
+        "src/octop_memory/service.py",
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/pipeline/promotion/__init__.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/server/control.py",
+        "src/octop_memory/core.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "business/domain-models/index.md",
+        "overview/callchain-panorama.md"
+      ]
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/server/registry.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/pipeline/promotion/__init__.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/application/host_files.py",
+        "src/octop_memory/adapters/cli/page_cmd.py",
+        "src/octop_memory/adapters/cli/dashboard.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/service.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "src/octop_memory/types.py",
+        "src/octop_memory/application/config.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/domain/codex_review.py",
+        "src/octop_memory/storage/backends/namespace.py",
+        "docs/agent/GLOSSARY.md"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "architecture/core-engine.md"
+      ]
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "src/octop_memory/core.py",
+        "src/octop_memory/service.py",
+        "src/octop_memory/types.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/pipeline/promotion/__init__.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/pipeline/episode/digest.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/pipeline/lifecycle/maintenance.py",
+        "src/octop_memory/storage/backends/__init__.py",
+        "src/octop_memory/storage/vector/__init__.py",
+        "src/octop_memory/ports/llm/_protocol.py",
+        "src/octop_memory/domain/retention.py",
+        "src/octop_memory/operations/migration/__init__.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/adapters/dashboard/server.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "src/octop_memory/__init__.py",
+        "src/octop_memory/service.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/pipeline/promotion/__init__.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/storage/backends/__init__.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/ports/llm/_protocol.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/server/registry.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/bridge/__init__.py",
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/application/dashboard_data.py",
+        "tests/test_architecture_boundaries.py",
+        "docs/agent/PROJECT_MAP.md"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "architecture/api-and-mcp-service.md",
+      "sourcePaths": [
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/config.py",
+        "src/octop_memory/server/control.py",
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/server/registry.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/adapters/bridge/__init__.py",
+        "src/octop_memory/adapters/dashboard/server.py",
+        "src/octop_memory/application/dashboard_data.py",
+        "src/octop_memory/adapters/cli/server_cmd.py",
+        "SERVER.md"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "architecture/core-engine.md",
+        "architecture/data-and-adapter.md",
+        "integrations/index.md"
+      ]
+    },
+    {
+      "page": "architecture/async-job-worker.md",
+      "sourcePaths": [
+        "src/octop_memory/application/host_files.py",
+        "src/octop_memory/service.py",
+        "src/octop_memory/pipeline/lifecycle/maintenance.py",
+        "src/octop_memory/pipeline/lifecycle/dreaming.py",
+        "src/octop_memory/pipeline/lifecycle/gc.py",
+        "src/octop_memory/pipeline/lifecycle/vacuum.py",
+        "src/octop_memory/pipeline/lifecycle/consolidate.py",
+        "src/octop_memory/pipeline/lifecycle/checkpoint_gc.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/pipeline/page/trigger.py",
+        "src/octop_memory/pipeline/episode/digest.py",
+        "src/octop_memory/application/checkpoint_maintenance.py",
+        "src/octop_memory/operations/migration/backfill.py",
+        "src/octop_memory/adapters/cli/dashboard.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "architecture/core-engine.md",
+        "business/wf-manual-document-governance.md"
+      ]
+    },
+    {
+      "page": "architecture/core-engine.md",
+      "sourcePaths": [
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/pipeline/recall/router.py",
+        "src/octop_memory/pipeline/recall/rerank.py",
+        "src/octop_memory/pipeline/recall/budget.py",
+        "src/octop_memory/pipeline/recall/timeout.py",
+        "src/octop_memory/pipeline/recall/multi_source.py",
+        "src/octop_memory/pipeline/recall/cache.py",
+        "src/octop_memory/pipeline/promotion/checks.py",
+        "src/octop_memory/pipeline/promotion/__init__.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/ports/llm/_protocol.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "architecture/data-and-adapter.md",
+        "business/wf-recall.md"
+      ]
+    },
+    {
+      "page": "architecture/data-and-adapter.md",
+      "sourcePaths": [
+        "src/octop_memory/core.py",
+        "src/octop_memory/storage/backends/__init__.py",
+        "src/octop_memory/storage/backends/sqlite.py",
+        "src/octop_memory/storage/backends/postgres.py",
+        "src/octop_memory/storage/backends/postgres_pool.py",
+        "src/octop_memory/storage/backends/postgres_legacy.py",
+        "src/octop_memory/storage/backends/namespace.py",
+        "src/octop_memory/storage/backends/fts_text.py",
+        "src/octop_memory/storage/driver_errors.py",
+        "src/octop_memory/storage/vector/__init__.py",
+        "src/octop_memory/storage/vector/chroma.py",
+        "src/octop_memory/storage/vector/qdrant.py",
+        "src/octop_memory/storage/vector/embeddings.py",
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/ports/llm/mock.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md",
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/downstream/vector-index-backends.md"
+      ]
+    },
+    {
+      "page": "architecture/ui-and-cli.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/adapters/cli/config.py",
+        "src/octop_memory/adapters/cli/server_cmd.py",
+        "src/octop_memory/adapters/cli/memory_cmd.py",
+        "src/octop_memory/adapters/cli/candidate_cmd.py",
+        "src/octop_memory/adapters/cli/page_cmd.py",
+        "src/octop_memory/adapters/cli/openclaw_cmd.py",
+        "src/octop_memory/adapters/cli/dashboard.py",
+        "src/octop_memory/adapters/dashboard/static/index.html",
+        "plugins/harness/octopmemory_harness/installer.py",
+        "plugins/harness/octopmemory_harness/cli.py",
+        "plugins/harness/octopmemory_harness/hook_scripts/lib/octop-memory-client.mjs",
+        "plugins/hermes/octopmemory/cli.py",
+        "plugins/openclaw/octopmemory/src/index.ts",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "contracts/api/cli-commands.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/ports/llm/_protocol.py",
+        "src/octop_memory/storage/vector/embeddings.py",
+        "src/octop_memory/storage/vector/chroma.py",
+        "src/octop_memory/storage/vector/qdrant.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/server/registry.py",
+        "src/octop_memory/storage/driver_errors.py",
+        "src/octop_memory/core.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/openai-compat-llm.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/storage/vector/embeddings.py",
+        "src/octop_memory/service.py",
+        "src/octop_memory/core.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/openai-compat-llm.md",
+        "integrations/downstream/embedding-providers.md",
+        "integrations/downstream/vector-index-backends.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/openai-compat-llm.md",
+      "sourcePaths": [
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/ports/llm/_protocol.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/pipeline/promotion/llm_hook.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/pipeline/episode/__init__.py",
+        "src/octop_memory/pipeline/episode/digest.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/embedding-providers.md",
+      "sourcePaths": [
+        "src/octop_memory/storage/vector/embeddings.py",
+        "src/octop_memory/storage/vector/__init__.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/_config_io.py",
+        "README.md",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/vector-index-backends.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/vector-index-backends.md",
+      "sourcePaths": [
+        "src/octop_memory/storage/vector/chroma.py",
+        "src/octop_memory/storage/vector/qdrant.py",
+        "src/octop_memory/storage/vector/__init__.py",
+        "src/octop_memory/storage/driver_errors.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/pipeline/recall/multi_source.py",
+        "pyproject.toml",
+        "README.md"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/embedding-providers.md"
+      ]
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "src/octop_memory/service.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/operations/migration/__init__.py",
+        "src/octop_memory/server/control.py",
+        "docs/agent/PROJECT_MAP.md"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "business/wf-capture-extract-promote.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/pipeline/promotion/__init__.py",
+        "src/octop_memory/pipeline/promotion/checks.py",
+        "src/octop_memory/pipeline/page/trigger.py",
+        "src/octop_memory/pipeline/episode/__init__.py",
+        "src/octop_memory/types.py",
+        "src/octop_memory/application/config.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "integrations/downstream/openai-compat-llm.md"
+      ]
+    },
+    {
+      "page": "business/wf-recall.md",
+      "sourcePaths": [
+        "src/octop_memory/service.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/pipeline/recall/parser.py",
+        "src/octop_memory/pipeline/recall/router.py",
+        "src/octop_memory/pipeline/recall/multi_source.py",
+        "src/octop_memory/pipeline/recall/rerank.py",
+        "src/octop_memory/pipeline/recall/budget.py",
+        "src/octop_memory/pipeline/recall/cache.py",
+        "src/octop_memory/pipeline/recall/suppress.py",
+        "src/octop_memory/pipeline/recall/names.py",
+        "src/octop_memory/pipeline/recall/fields.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/application/config.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "architecture/core-engine.md"
+      ]
+    },
+    {
+      "page": "business/wf-manual-document-governance.md",
+      "sourcePaths": [
+        "src/octop_memory/service.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/domain/retention.py",
+        "src/octop_memory/pipeline/recall/suppress.py",
+        "src/octop_memory/pipeline/lifecycle/dreaming.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/types.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "business/wf-recall.md",
+        "architecture/async-job-worker.md"
+      ]
+    },
+    {
+      "page": "business/wf-migration-portable.md",
+      "sourcePaths": [
+        "src/octop_memory/operations/migration/__init__.py",
+        "src/octop_memory/operations/migration/export.py",
+        "src/octop_memory/operations/migration/import_.py",
+        "src/octop_memory/operations/migration/rename.py",
+        "src/octop_memory/operations/migration/preview.py",
+        "src/octop_memory/operations/migration/backfill.py",
+        "src/octop_memory/operations/migration/portable/sources.py",
+        "src/octop_memory/operations/migration/portable/packer.py",
+        "src/octop_memory/operations/migration/portable/adopter.py",
+        "src/octop_memory/operations/migration/portable/doctor.py",
+        "src/octop_memory/operations/migration/portable/models.py",
+        "src/octop_memory/adapters/cli/migration_cmd.py",
+        "src/octop_memory/adapters/cli/portable_cmd.py",
+        "src/octop_memory/storage/backends/namespace.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "business/wf-space-token-admin.md",
+      "sourcePaths": [
+        "src/octop_memory/server/control.py",
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/config.py",
+        "src/octop_memory/server/registry.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/adapters/cli/server_cmd.py",
+        "src/octop_memory/storage/backends/namespace.py",
+        "SERVER.md"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "architecture/api-and-mcp-service.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "src/octop_memory/types.py",
+        "src/octop_memory/storage/backends/sqlite.py",
+        "src/octop_memory/storage/backends/__init__.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/application/dashboard_data.py",
+        "src/octop_memory/operations/migration/__init__.py",
+        "docs/agent/PROJECT_MAP.md"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "business/domain-models/memory-layer-entities.md",
+        "architecture/data-and-adapter.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/memory-layer-entities.md",
+      "sourcePaths": [
+        "src/octop_memory/types.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/pipeline/promotion/checks.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/pipeline/page/user_notes.py",
+        "src/octop_memory/domain/alias.py",
+        "src/octop_memory/storage/backends/__init__.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/index.md",
+        "business/wf-capture-extract-promote.md"
+      ],
+      "usedBy": [
+        "architecture/data-and-adapter.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/application/dashboard_data.py",
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/adapters/dashboard/server.py",
+        "src/octop_memory/server/config.py",
+        "SERVER.md",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "contracts/api/mcp-tools.md",
+        "contracts/api/admin-http.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "contracts/api/mcp-tools.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/types.py",
+        "src/octop_memory/domain/codex_review.py",
+        "SERVER.md"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/api-and-mcp-service.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md",
+        "contracts/error-codes.md"
+      ]
+    },
+    {
+      "page": "contracts/api/admin-http.md",
+      "sourcePaths": [
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/control.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/server/config.py",
+        "SERVER.md"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "business/wf-space-token-admin.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "contracts/api/bridge-jsonrpc.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/adapters/bridge/__init__.py",
+        "src/octop_memory/application/dashboard_data.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/application/path_projection.py",
+        "src/octop_memory/storage/driver_errors.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/api-and-mcp-service.md"
+      ],
+      "usedBy": [
+        "contracts/error-codes.md",
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "contracts/api/cli-commands.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/adapters/cli/config.py",
+        "src/octop_memory/adapters/cli/server_cmd.py",
+        "src/octop_memory/adapters/cli/memory_cmd.py",
+        "src/octop_memory/adapters/cli/raw_cmd.py",
+        "src/octop_memory/adapters/cli/candidate_cmd.py",
+        "src/octop_memory/adapters/cli/atom_cmd.py",
+        "src/octop_memory/adapters/cli/entity_cmd.py",
+        "src/octop_memory/adapters/cli/journal_cmd.py",
+        "src/octop_memory/adapters/cli/page_cmd.py",
+        "src/octop_memory/adapters/cli/recall_cmd.py",
+        "src/octop_memory/adapters/cli/thread_cmd.py",
+        "src/octop_memory/adapters/cli/migration_cmd.py",
+        "src/octop_memory/adapters/cli/gc_cmd.py",
+        "src/octop_memory/adapters/cli/db_cmd.py",
+        "src/octop_memory/adapters/cli/consolidate_cmd.py",
+        "src/octop_memory/adapters/cli/openclaw_cmd.py",
+        "src/octop_memory/adapters/cli/episode_cmd.py",
+        "src/octop_memory/adapters/cli/portable_cmd.py",
+        "src/octop_memory/adapters/cli/dashboard.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/ui-and-cli.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "business/wf-migration-portable.md"
+      ]
+    },
+    {
+      "page": "contracts/api/dashboard-http.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/dashboard/server.py",
+        "src/octop_memory/adapters/dashboard/static/index.html",
+        "src/octop_memory/adapters/cli/dashboard.py",
+        "pyproject.toml",
+        "docs/agent/KNOWN_RISKS.md"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/ui-and-cli.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/server/config.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/pipeline/extractor/parser.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/ports/llm/_protocol.py",
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/storage/driver_errors.py",
+        "src/octop_memory/storage/backends/__init__.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/pipeline/episode/__init__.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/_config_io.py",
+        "src/octop_memory/application/config.py",
+        "src/octop_memory/server/config.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/adapters/cli/dashboard.py",
+        "src/octop_memory/adapters/cli/page_cmd.py",
+        "src/octop_memory/adapters/cli/openclaw_cmd.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/storage/vector/embeddings.py",
+        "src/octop_memory/operations/migration/portable/doctor.py",
+        "src/octop_memory/operations/migration/portable/adopter.py",
+        "plugins/harness/octopmemory_harness/installer.py",
+        "plugins/harness/octopmemory_harness/cli.py",
+        "plugins/harness/octopmemory_harness/hook_scripts/lib/octop-memory-client.mjs",
+        "plugins/harness/octopmemory_harness/hook_scripts/lib/octop_ingest.py",
+        "plugins/harness/octopmemory_harness/hook_scripts/codex/user-prompt-recall.mjs",
+        "plugins/harness/octopmemory_harness/hook_scripts/claude-code/stop-capture.mjs",
+        "plugins/harness/octopmemory_harness/hook_scripts/dsh/stop-capture.mjs",
+        "plugins/harness/octopmemory_harness/hook_scripts/dsh/memory-target.mjs",
+        "plugins/harness/octopmemory_harness/hook_scripts/kiro/stop-capture.mjs",
+        "plugins/harness/install.sh",
+        "plugins/hermes/octopmemory/install_lib.py",
+        "plugins/openclaw/octopmemory/src/config.ts",
+        ".github/workflows/ci.yml",
+        "pyproject.toml",
+        "docs/agent/PROJECT_MAP.md",
+        "SERVER.md"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "integrations/downstream/openai-compat-llm.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "Makefile",
+        "pyproject.toml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/release.yml",
+        "tests/conftest.py",
+        "tests/test_architecture_boundaries.py",
+        "tests/test_backend_parity.py",
+        "tests/test_agent_docs.py",
+        "tests/test_postgres.py",
+        "tests/test_server.py",
+        "tests/test_recall_pipeline.py",
+        ".githooks/pre-commit",
+        "AGENTS.md",
+        "CONTRIBUTING.md"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/boundary.md",
+        "architecture/module-dep-matrix.md"
+      ]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "pyproject.toml",
+        "Makefile",
+        "SERVER.md",
+        "src/octop_memory/server/app.py",
+        "src/octop_memory/server/config.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/storage/backends/namespace.py",
+        "src/octop_memory/_config_io.py",
+        "src/octop_memory/adapters/dashboard/server.py",
+        "src/octop_memory/adapters/cli/server_cmd.py",
+        "scripts/deploy-openclaw.sh",
+        "plugins/harness/install.sh",
+        ".github/workflows/release.yml",
+        "CONTRIBUTING.md"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/control.py",
+        "src/octop_memory/application/runtime.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/application/dashboard_data.py",
+        "src/octop_memory/adapters/bridge/server.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/adapters/dashboard/server.py",
+        "docs/agent/KNOWN_RISKS.md",
+        "SERVER.md"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "operations/deployment-and-runtime.md"
+      ],
+      "usedBy": [
+        "operations/pitfalls-and-adr.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "docs/agent/DECISIONS.md",
+        "docs/agent/KNOWN_RISKS.md",
+        "docs/agent/PROJECT_MAP.md",
+        "src/octop_memory/application/config.py",
+        "src/octop_memory/pipeline/recall/__init__.py",
+        "src/octop_memory/pipeline/page/user_notes.py",
+        "src/octop_memory/pipeline/page/regenerator.py",
+        "src/octop_memory/storage/backends/postgres_legacy.py",
+        "src/octop_memory/core.py",
+        "src/octop_memory/adapters/dashboard/server.py",
+        "src/octop_memory/pipeline/extractor/__init__.py",
+        "src/octop_memory/operations/retention.py",
+        "src/octop_memory/server/control.py",
+        "src/octop_memory/_config_io.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/boundary.md",
+        "architecture/module-dep-matrix.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [
+        "docs/agent/PROJECT_MAP.md",
+        "README.md",
+        "SERVER.md",
+        "src/octop_memory/adapters/bridge/__init__.py",
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "plugins/harness/octopmemory_harness/installer.py",
+        "src/octop_memory/application/path_projection.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": []
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}

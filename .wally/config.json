@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "./scripts/deploy-openclaw.sh",
+    "guide": "",
+    "verify": "deploy-openclaw.sh step 7 runs the octop-memory openclaw doctor self-check; run bash scripts/e2e_openclaw_test.sh for full post-deploy verification.",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No rollback or reverse procedure is defined in the reviewed files (Makefile, scripts/deploy-openclaw.sh, .github/workflows/ci.yml, README.md); the rollback field is therefore left empty.",
+      "No concrete deployment host/environment or credential acquisition method is documented: deploy-openclaw.sh only defaults to local ~/.openclaw paths and requires REPO_URL (SSH) or optional sudo, while README defers real credentials to external deployment configuration that is not part of the reviewed files."
+    ]
+  },
+  "it": {
+    "command": "bash scripts/e2e_openclaw_test.sh",
+    "guide": "",
+    "success_criteria": "All checks pass with FAILED=0 and exit code 0: octopmemory-bridge --probe returns ok=true/fts5=true, openclaw.json has namespace/profile/bridge with plugins.slots.memory=octopmemory, memory.sqlite is valid SQLite with raw_events data, and dashboard /api/connect, /api/stats and /api/namespaces return ok; CI additionally requires make lint, make typecheck and make test (pytest with coverage) to pass.",
+    "readiness": "ready",
+    "gaps": []
+  }
+}
