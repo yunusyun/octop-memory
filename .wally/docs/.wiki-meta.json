@@ -1,0 +1,804 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T13:48:37Z",
+  "commitHash": "98518a5362cca1643735cf4b4581da0e06e7490b",
+  "branch": "chore/wally-init-20261129-c68318",
+  "mode": "full",
+  "pageCount": 39,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "baselineCheck": {
+    "checkedHead": "98518a5362cca1643735cf4b4581da0e06e7490b",
+    "sourceWorktreeClean": true,
+    "generatedDocsPendingServerCommit": true,
+    "unresolvedItems": []
+  },
+  "pageOrder": [
+    "INDEX.md",
+    "overview/glossary.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/core-engine.md",
+    "architecture/api-service.md",
+    "architecture/async-job-worker.md",
+    "architecture/data-and-adapter.md",
+    "architecture/ui-and-cli.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/llm-gateway.md",
+    "integrations/downstream/embedding-provider.md",
+    "integrations/downstream/postgresql.md",
+    "integrations/downstream/chroma.md",
+    "integrations/downstream/qdrant.md",
+    "integrations/downstream/host-processes.md",
+    "business/index.md",
+    "business/wf-capture-extract-promote.md",
+    "business/wf-recall.md",
+    "business/wf-page-regeneration.md",
+    "business/wf-migration-portable.md",
+    "business/domain-models/index.md",
+    "business/domain-models/atom-and-candidate.md",
+    "business/domain-models/entity-page-and-tree.md",
+    "business/domain-models/raw-event-episode-journal.md",
+    "contracts/api-reference.md",
+    "contracts/api/cli-commands.md",
+    "contracts/api/mcp-and-rpc.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    ".github/workflows/ci.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".python-version": [
+      "operations/dev-and-test.md"
+    ],
+    ".wally/config.json": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "CONTRIBUTING.md": [
+      "operations/dev-and-test.md"
+    ],
+    "Makefile": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "SERVER.md": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "docs/agent/DECISIONS.md": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "docs/agent/GLOSSARY.md": [
+      "overview/glossary.md"
+    ],
+    "docs/agent/PROJECT_MAP.md": [
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md"
+    ],
+    "docs/integrations.md": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "plugins/harness/octopmemory_harness/installer.py": [
+      "architecture/ui-and-cli.md"
+    ],
+    "pyproject.toml": [
+      "architecture/api-service.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api-reference.md",
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/embedding-provider.md",
+      "integrations/downstream/postgresql.md",
+      "integrations/downstream/qdrant.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "scripts/deploy-openclaw.sh": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "scripts/e2e_hermes_test.sh": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "scripts/e2e_openclaw_test.sh": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_memory/__init__.py": [
+      "architecture/module-dep-matrix.md",
+      "contracts/api-reference.md"
+    ],
+    "src/octop_memory/_config_io.py": [
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md",
+      "integrations/downstream/host-processes.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/_version.py": [
+      "architecture/index.md"
+    ],
+    "src/octop_memory/adapters/bridge/__init__.py": [
+      "integrations/downstream/host-processes.md"
+    ],
+    "src/octop_memory/adapters/bridge/handlers.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/host-processes.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/adapters/bridge/server.py": [
+      "architecture/async-job-worker.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/configuration.md",
+      "integrations/downstream/host-processes.md",
+      "integrations/downstream/postgresql.md",
+      "integrations/index.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/adapters/cli/__init__.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/ui-and-cli.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/adapters/cli/atom_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/candidate_cmd.py": [
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_memory/adapters/cli/checkpoint_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/config.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/consolidate_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/dashboard.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_memory/adapters/cli/db_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/entity_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/episode_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/gc_cmd.py": [
+      "architecture/async-job-worker.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/journal_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/memory_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/migration_cmd.py": [
+      "business/wf-migration-portable.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/openclaw_cmd.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md",
+      "integrations/downstream/host-processes.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/adapters/cli/page_cmd.py": [
+      "architecture/ui-and-cli.md",
+      "business/wf-page-regeneration.md",
+      "contracts/api/cli-commands.md",
+      "contracts/configuration.md",
+      "integrations/downstream/host-processes.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/adapters/cli/portable_cmd.py": [
+      "business/wf-migration-portable.md",
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/raw_cmd.py": [
+      "contracts/api/cli-commands.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/adapters/cli/recall_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/server_cmd.py": [
+      "architecture/api-service.md",
+      "architecture/ui-and-cli.md",
+      "contracts/api/cli-commands.md",
+      "operations/deployment-and-runtime.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/adapters/cli/slim_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/cli/thread_cmd.py": [
+      "contracts/api/cli-commands.md"
+    ],
+    "src/octop_memory/adapters/dashboard/server.py": [
+      "architecture/ui-and-cli.md"
+    ],
+    "src/octop_memory/application/config.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md",
+      "contracts/configuration.md",
+      "integrations/downstream/host-processes.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_memory/application/dashboard_data.py": [
+      "architecture/ui-and-cli.md",
+      "contracts/api/mcp-and-rpc.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/application/host_files.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/host-processes.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/application/path_projection.py": [
+      "contracts/error-codes.md"
+    ],
+    "src/octop_memory/application/runtime.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/raw-event-episode-journal.md",
+      "business/wf-capture-extract-promote.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/llm-gateway.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/core.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/atom-and-candidate.md",
+      "business/domain-models/entity-page-and-tree.md",
+      "business/domain-models/index.md",
+      "business/domain-models/raw-event-episode-journal.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-page-regeneration.md",
+      "contracts/configuration.md",
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/embedding-provider.md",
+      "integrations/downstream/postgresql.md",
+      "integrations/downstream/qdrant.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/domain/retention.py": [
+      "overview/glossary.md"
+    ],
+    "src/octop_memory/operations/migration/backfill.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/export.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/import_.py": [
+      "business/domain-models/atom-and-candidate.md",
+      "business/domain-models/entity-page-and-tree.md",
+      "business/domain-models/raw-event-episode-journal.md",
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/adopter.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/doctor.py": [
+      "business/wf-migration-portable.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_memory/operations/migration/portable/models.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/packer.py": [
+      "architecture/index.md",
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/portable/sources.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/preview.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/migration/rename.py": [
+      "business/wf-migration-portable.md"
+    ],
+    "src/octop_memory/operations/retention.py": [
+      "business/index.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/pipeline/episode/__init__.py": [
+      "business/domain-models/raw-event-episode-journal.md"
+    ],
+    "src/octop_memory/pipeline/episode/digest.py": [
+      "architecture/async-job-worker.md",
+      "business/domain-models/raw-event-episode-journal.md"
+    ],
+    "src/octop_memory/pipeline/extractor/__init__.py": [
+      "architecture/core-engine.md",
+      "business/wf-capture-extract-promote.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/extractor/parser.py": [
+      "business/domain-models/atom-and-candidate.md",
+      "business/domain-models/index.md",
+      "business/wf-capture-extract-promote.md",
+      "contracts/error-codes.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_memory/pipeline/extractor/prompts.py": [
+      "integrations/downstream/llm-gateway.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/checkpoint_gc.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/consolidate.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/dreaming.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/gc.py": [
+      "architecture/async-job-worker.md",
+      "business/index.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/maintenance.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/lifecycle/vacuum.py": [
+      "architecture/async-job-worker.md"
+    ],
+    "src/octop_memory/pipeline/page/regenerator.py": [
+      "business/domain-models/entity-page-and-tree.md",
+      "business/wf-page-regeneration.md",
+      "integrations/downstream/llm-gateway.md"
+    ],
+    "src/octop_memory/pipeline/page/trigger.py": [
+      "architecture/async-job-worker.md",
+      "architecture/core-engine.md",
+      "business/domain-models/entity-page-and-tree.md",
+      "business/wf-page-regeneration.md",
+      "contracts/error-codes.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/promotion/__init__.py": [
+      "business/domain-models/atom-and-candidate.md"
+    ],
+    "src/octop_memory/pipeline/promotion/checks.py": [
+      "architecture/core-engine.md",
+      "business/domain-models/atom-and-candidate.md",
+      "business/domain-models/index.md",
+      "business/wf-capture-extract-promote.md"
+    ],
+    "src/octop_memory/pipeline/promotion/fallback.py": [
+      "architecture/async-job-worker.md",
+      "business/domain-models/atom-and-candidate.md"
+    ],
+    "src/octop_memory/pipeline/promotion/llm_hook.py": [
+      "integrations/downstream/llm-gateway.md"
+    ],
+    "src/octop_memory/pipeline/recall/__init__.py": [
+      "architecture/core-engine.md",
+      "business/wf-recall.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_memory/pipeline/recall/budget.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/cache.py": [
+      "architecture/data-and-adapter.md",
+      "business/wf-recall.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/pipeline/recall/diversify.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/multi_source.py": [
+      "business/domain-models/index.md",
+      "business/wf-recall.md",
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/embedding-provider.md",
+      "integrations/downstream/qdrant.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/pipeline/recall/parser.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/rerank.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/router.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/suppress.py": [
+      "business/wf-recall.md"
+    ],
+    "src/octop_memory/pipeline/recall/thread_state.py": [
+      "business/domain-models/entity-page-and-tree.md"
+    ],
+    "src/octop_memory/pipeline/recall/timeout.py": [
+      "business/wf-recall.md",
+      "contracts/error-codes.md"
+    ],
+    "src/octop_memory/ports/llm/_protocol.py": [
+      "architecture/core-engine.md",
+      "architecture/data-and-adapter.md",
+      "business/wf-capture-extract-promote.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/llm-gateway.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/ports/llm/mock.py": [
+      "architecture/index.md"
+    ],
+    "src/octop_memory/ports/llm/openai_compat.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/llm-gateway.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_memory/server/admin.py": [
+      "architecture/api-service.md",
+      "contracts/api-reference.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_memory/server/app.py": [
+      "architecture/api-service.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/api-reference.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/server/config.py": [
+      "architecture/api-service.md",
+      "contracts/configuration.md",
+      "integrations/downstream/postgresql.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_memory/server/control.py": [
+      "architecture/api-service.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md"
+    ],
+    "src/octop_memory/server/mcp.py": [
+      "architecture/api-service.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-recall.md",
+      "contracts/api-reference.md",
+      "contracts/api/mcp-and-rpc.md",
+      "contracts/error-codes.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_memory/server/registry.py": [
+      "architecture/api-service.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/service.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-recall.md",
+      "contracts/api-reference.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/storage/backends/__init__.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "contracts/error-codes.md"
+    ],
+    "src/octop_memory/storage/backends/namespace.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/postgresql.md",
+      "overview/business-architecture.md"
+    ],
+    "src/octop_memory/storage/backends/postgres.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/postgresql.md",
+      "integrations/index.md"
+    ],
+    "src/octop_memory/storage/backends/postgres_checkpoint_retention.py": [
+      "integrations/downstream/postgresql.md"
+    ],
+    "src/octop_memory/storage/backends/postgres_legacy.py": [
+      "integrations/downstream/postgresql.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/storage/backends/postgres_pool.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/postgresql.md"
+    ],
+    "src/octop_memory/storage/backends/sqlite.py": [
+      "architecture/data-and-adapter.md",
+      "architecture/index.md",
+      "business/domain-models/atom-and-candidate.md",
+      "business/domain-models/entity-page-and-tree.md",
+      "business/domain-models/index.md",
+      "business/domain-models/raw-event-episode-journal.md"
+    ],
+    "src/octop_memory/storage/driver_errors.py": [
+      "architecture/data-and-adapter.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/postgresql.md",
+      "integrations/index.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_memory/storage/vector/__init__.py": [
+      "architecture/data-and-adapter.md",
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/embedding-provider.md",
+      "integrations/downstream/qdrant.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_memory/storage/vector/chroma.py": [
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/embedding-provider.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_memory/storage/vector/embeddings.py": [
+      "architecture/data-and-adapter.md",
+      "contracts/configuration.md",
+      "integrations/downstream/chroma.md",
+      "integrations/downstream/embedding-provider.md",
+      "integrations/downstream/qdrant.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_memory/storage/vector/qdrant.py": [
+      "integrations/downstream/qdrant.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_memory/types.py": [
+      "architecture/core-engine.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/atom-and-candidate.md",
+      "business/domain-models/entity-page-and-tree.md",
+      "business/domain-models/index.md",
+      "business/domain-models/raw-event-episode-journal.md",
+      "business/wf-capture-extract-promote.md",
+      "business/wf-page-regeneration.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "tests/conftest.py": [
+      "contracts/configuration.md",
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_agent_docs.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_architecture_boundaries.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_backend_parity.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_postgres.py": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "externalReferencePages": [
+    "apis/_template.md",
+    "apis/index.md",
+    "devops/env.md",
+    "devops/test-env-deploy.md",
+    "integration_test/integration_test.md",
+    "sqls/README.md",
+    "unittest/unittest.md"
+  ],
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "architecture/core-engine.md",
+      "sourcePaths": [
+        "src/octop_memory/core.py",
+        "src/octop_memory/service.py",
+        "src/octop_memory/application/runtime.py"
+      ],
+      "dependsOn": [
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "architecture/api-service.md",
+        "architecture/ui-and-cli.md",
+        "business/wf-recall.md"
+      ]
+    },
+    {
+      "page": "architecture/api-service.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/server/admin.py",
+        "src/octop_memory/server/app.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md",
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "contracts/api/mcp-and-rpc.md"
+      ]
+    },
+    {
+      "page": "architecture/async-job-worker.md",
+      "sourcePaths": [
+        "src/octop_memory/pipeline/lifecycle/gc.py",
+        "src/octop_memory/pipeline/lifecycle/vacuum.py",
+        "src/octop_memory/pipeline/page/trigger.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "architecture/data-and-adapter.md",
+      "sourcePaths": [
+        "src/octop_memory/storage/backends/sqlite.py",
+        "src/octop_memory/storage/backends/postgres.py",
+        "src/octop_memory/ports/llm/openai_compat.py"
+      ],
+      "dependsOn": [
+        "architecture/module-dep-matrix.md"
+      ],
+      "usedBy": [
+        "architecture/core-engine.md",
+        "integrations/index.md"
+      ]
+    },
+    {
+      "page": "architecture/ui-and-cli.md",
+      "sourcePaths": [
+        "src/octop_memory/adapters/cli/__init__.py",
+        "src/octop_memory/adapters/bridge/handlers.py",
+        "src/octop_memory/adapters/bridge/server.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md"
+      ],
+      "usedBy": [
+        "contracts/api/cli-commands.md",
+        "contracts/api/mcp-and-rpc.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/llm-gateway.md",
+      "sourcePaths": [
+        "src/octop_memory/ports/llm/openai_compat.py",
+        "src/octop_memory/ports/llm/_protocol.py"
+      ],
+      "dependsOn": [
+        "architecture/data-and-adapter.md"
+      ],
+      "usedBy": [
+        "business/wf-capture-extract-promote.md",
+        "business/wf-page-regeneration.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "src/octop_memory/server/mcp.py",
+        "src/octop_memory/application/runtime.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/llm-gateway.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "src/octop_memory/types.py",
+        "src/octop_memory/storage/backends/sqlite.py"
+      ],
+      "dependsOn": [
+        "business/index.md"
+      ],
+      "usedBy": [
+        "architecture/index.md"
+      ]
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "maxJaccard": 0.156,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
